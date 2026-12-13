@@ -2,6 +2,10 @@
 
 The backend for an Android app that connects farmers with buyers in Pakistan. Farmers list crops, buyers send offers or buy directly, and everyone can check daily mandi (market) rates.
 
+**Live API:** https://farmers-marketplace-api.onrender.com · **Android app:** [Kisan Bazaar](https://github.com/Yaqoob-Samoon/farmers-marketplace-app) ([download the APK](https://github.com/Yaqoob-Samoon/farmers-marketplace-app/releases/latest))
+
+> Hosted on Render's free plan, which sleeps when idle, so the first request can take up to a minute.
+
 ## Features
 
 - **Listings:** farmers add, edit and delete crops, with photos stored on Cloudinary
